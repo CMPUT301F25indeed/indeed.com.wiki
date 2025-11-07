@@ -44,3 +44,4 @@ Each image represents updated screens and flow changes for Entrant, Organizer, a
 ---
 
 _These mockups and storyboard sequences illustrate updated designs and flows for Part 3 of the Event Lottery System._
+
