@@ -4,7 +4,7 @@ This section includes all final deliverables for the project.
 
 ### Deliverables
 - [Final UML Diagram](./Final-UML-Diagram)
-- [Final Product Backlog](https://github.com/orgs/CMPUT301F25indeed/projects/1/views/1)
+- [Final Product Backlog](https://github.com/orgs/CMPUT301F25indeed/projects/5)
 - [Sprint Reviews and Demo Plan](./Sprint-Reviews-Demo)
 - [Code Base Summary](./Code-Base-Summary)
 - [Testing Coverage Summary](./Testing-Coverage-Summary)

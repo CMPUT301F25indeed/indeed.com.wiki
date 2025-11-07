@@ -3,7 +3,7 @@
 This section contains all deliverables for **Project Part 2** of the Event Lottery System project.
 
 ### Deliverables
-- [Product Backlog](https://github.com/orgs/CMPUT301F25indeed/projects/2)
+- [Product Backlog](https://github.com/orgs/CMPUT301F25indeed/projects/5)
 - [UI Mockups and Storyboards](./UI-Mockups-and-Storyboards)
 - [CRC Cards (Object-Oriented Analysis)](./CRC-Cards)
 - [Glossary](./Glossary)
