@@ -5,7 +5,7 @@ Each image represents updated screens and flow changes for Entrant, Organizer, a
 
 ---
 
-![Slide 1](https://github.com/CMPUT301F25indeed/indeed.com/blob/main/docs/uiMockups-Part-3/176254271149-1594cf1c-b6f8-4291-9f18-fb5f8a484856_1.jpg)
+![Slide 1](https://raw.githubusercontent.com/CMPUT301F25indeed/indeed.com/main/docs/uiMockups-Part-3/176254271149-1594cf1c-b6f8-4291-9f18-fb5f8a484856_1.jpg)
 ![Slide 2](https://github.com/CMPUT301F25indeed/indeed.com/blob/main/docs/uiMockups-Part-3/176254271149-1594cf1c-b6f8-4291-9f18-fb5f8a484856_2.jpg)
 ![Slide 3](https://github.com/CMPUT301F25indeed/indeed.com/blob/main/docs/uiMockups-Part-3/176254271149-1594cf1c-b6f8-4291-9f18-fb5f8a484856_3.jpg)
 ![Slide 4](https://github.com/CMPUT301F25indeed/indeed.com/blob/main/docs/uiMockups-Part-3/176254271149-1594cf1c-b6f8-4291-9f18-fb5f8a484856_4.jpg)
