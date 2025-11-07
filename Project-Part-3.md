@@ -3,7 +3,7 @@
 This section includes all deliverables for **Part 3** of the project.
 
 ### Deliverables
-- [Updated UML Diagram](./UML-Diagram-Part-3)
+- [Updated UML Diagram](https://github.com/CMPUT301F25indeed/indeed.com/blob/main/docs/UML/UML%20Part%203.pdf?raw=true)
 - [Testing Structure](./Testing-Structure-Part-3)
 - [Sprint Planning and Reviews](./Sprint-Planning-Part-3)
 - [Updated Product Backlog](https://github.com/orgs/CMPUT301F25indeed/projects/5)
