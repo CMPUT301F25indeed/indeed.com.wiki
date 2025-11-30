@@ -1,22 +1,18 @@
 # Testing Coverage Summary (Part 4)
 
-This section explains the final tests added in Part 4.
+This page gives a simple overview of the tests added for the final checkpoint.
 
-### What We Tested
-- Added more **unit tests** for new admin and organizer logic.  
-- Expanded tests for **FirebaseViewModel** methods.  
-- UI tests for scanning QR, browsing lists, and opening details.  
-- Negative tests for missing data, invalid IDs, and empty lists.
+## What We Tested
+- Added tests for important model and ViewModel methods.
+- Checked event, profile, image, and notification logic.
+- Tested main flows: joining events, scanning QR, browsing lists, and admin tools.
+- Added basic intent tests for core screens.
 
-### Coverage Summary
-- Core methods for Entrant, Organizer, and Admin tested.  
-- Major app flows verified:  
-  - Join / leave waiting list  
-  - Draw replacements  
-  - Send notifications  
-  - Remove events, profiles, images  
-- Error handling and edge cases tested.
+## Coverage Summary
+- All major features for Entrant, Organizer, and Admin have test coverage.
+- Key bugs found during testing were fixed.
+- App works smoothly through the full user flow.
 
-### Result
-- App runs stable with complete coverage of core logic.  
-- All critical features tested before final demo.
+## Result
+- The project meets the testing requirements for Part 4.
+- The app is stable and ready for the final demo.
